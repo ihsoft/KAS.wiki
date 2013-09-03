@@ -1,10 +1,8 @@
-0.3.1 (29 May 2013)
-
+#### 0.3.1 (29 May 2013)
 - Ignoring sound(s) or texture(s) not loaded (in case of a wrong installation directory), instead of messing up KAS parts behaviour
 - Warning message if a sounds or a texture is not found by the plugin. 
 
-0.3 (27 May 2013)
-
+#### 0.3 (27 May 2013)
  - KSP 0.20 Compatibility
  - Sounds & textures are now loaded properly from the new game database system
  - Anchor is back (temporary model however). In addition to its weight, it also provide drag and friction when touching the ground
@@ -20,14 +18,12 @@
  - New action groups and context menu to Invert key control
  - Camera no more reset after deploying a hook
 
-0.2.3 (1 May 2013)
-
+#### 0.2.3 (1 May 2013)
 - Fixed collisions between plug docked parts leading to unwanted explosions
 - Fixed some functions not working properly when winch and connector are reverted from the root part order 
 - Switching to docked mode will now correctly switch vessel and set neutral control to it
  
-0.2.2 (28 April 2013)
-
+#### 0.2.2 (28 April 2013)
 - Fixed grappling-hook which became buggy after a save/load
 - Fixed slowness caused by the GUI. (thanks to a.g.)
 - Fixed retract after using eject
@@ -38,12 +34,10 @@
 - Checking connector if upside down
 - Added an attach orientation parameter for the evagrab module
 
-0.2.1 (23 April 2013)
-
+#### 0.2.1 (23 April 2013)
 - Fixed disconnected/disappearing connector after a save/load in certain circumstances.
 
-0.2 (22 April 2013)
-
+#### 0.2 (22 April 2013)
 Features :
 -	Major overhaul of the winch system, introducing the new Connector/Port system
 -	Exchangeable hooks.
@@ -75,4 +69,4 @@ Bug Fixes and Tweaks:
 - Fixed grab when hooks are attached together.
 
 #### 0.1
-Initial release
+- Initial release
