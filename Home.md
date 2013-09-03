@@ -7,9 +7,9 @@ Welcome to the KAS wiki!
 - [Bug Reporting Guidelines](wiki/BugReporting)
 
 ## Concepts
-- [Using winches](wiki/Winches)
-- [Grabbing parts](wiki/Grab)
-- [Using containers](wiki/Containers)
+- [Configuring winches](wiki/EditorWinch)
+- [Grabbing parts](wiki/EditorHookBay)
+- [Using containers](wiki/EditorContainer)
 
 ## Reference
 - [List of Parts](wiki/Parts)
