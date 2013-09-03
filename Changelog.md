@@ -1,0 +1,78 @@
+0.3.1 (29 May 2013)
+
+- Ignoring sound(s) or texture(s) not loaded (in case of a wrong installation directory), instead of messing up KAS parts behaviour
+- Warning message if a sounds or a texture is not found by the plugin. 
+
+0.3 (27 May 2013)
+
+ - KSP 0.20 Compatibility
+ - Sounds & textures are now loaded properly from the new game database system
+ - Anchor is back (temporary model however). In addition to its weight, it also provide drag and friction when touching the ground
+ - Attach mode will now show a preview of the part destination instead of a sphere. Rotation can also be modified by pressing "b" and "n" keys
+ - Grabbed part mass is now added to eva mass for realism (can be disabled in the part.cfg)
+ - Hooks are now correctly aligned in the hook bay when stored
+ - Added a type parameter for the partBay module
+ - Part bay grab/store context menu reworked
+ - Separated EvaGrab module into two dedicated modules (KASModuleGrab & KASModuleAttach)
+ - Added sound path parameters to each module
+ - New action groups for enabling/disabling key control
+ - New action groups for enabling/disabling the GUI
+ - New action groups and context menu to Invert key control
+ - Camera no more reset after deploying a hook
+
+0.2.3 (1 May 2013)
+
+- Fixed collisions between plug docked parts leading to unwanted explosions
+- Fixed some functions not working properly when winch and connector are reverted from the root part order 
+- Switching to docked mode will now correctly switch vessel and set neutral control to it
+ 
+0.2.2 (28 April 2013)
+
+- Fixed grappling-hook which became buggy after a save/load
+- Fixed slowness caused by the GUI. (thanks to a.g.)
+- Fixed retract after using eject
+
+- Removed hook grab context menu for hook stored in the hook bay
+- Removed "Unplug and grab" action on plugged mountable connector port
+- Restricted winch to connector only to avoid non supported configuration
+- Checking connector if upside down
+- Added an attach orientation parameter for the evagrab module
+
+0.2.1 (23 April 2013)
+
+- Fixed disconnected/disappearing connector after a save/load in certain circumstances.
+
+0.2 (22 April 2013)
+
+Features :
+-	Major overhaul of the winch system, introducing the new Connector/Port system
+-	Exchangeable hooks.
+-	New parts : Connector, 0.5m and small radial connector port
+-	New parts : 0.5m horizontal and vertical winch
+-	New parts : grappling hook and hook bay
+-	New models : Electro magnet
+-	Winches can now eject parts locked (for grappling hook)
+-	Added an button to instantly strain the cable. 
+- 	Improved parts description in editor.
+-	GUI menu reworked, added some new actions.
+-	Winches can be renamed on the GUI.
+-	New sounds, reduced mod size by using .ogg files.
+- 	Added control of the winches with the numpad key (extend, retract, eject, current hook action)
+-	Pressing grab key will not more grab already attached, grabbed or winch locked parts. Context menu are now the only way to grab this parts.
+-	Added eva context menu and key press control on the connector for winch control (release, retract, extend)
+-	Improved hook state context menus
+
+Bug Fixes and Tweaks:
+-	Stacking winches and grab the hook on one of the attached winch no more misalign the cable position.
+-	Hook always return to the original position on lock instead of moving more and more at each lock.
+-	Hook with child parts now return to the correct position after load/save/warp.
+-	Misc bugfixes
+
+#### 0.1.1
+- Fixed missing cable texture and sounds for the Mac version.
+- Added messages when electricity is depleted.
+- Added cable distance before strain on the winch GUI
+- Fixed grab when hooks are attached together.
+
+#### 0.1
+Initial release
