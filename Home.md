@@ -20,7 +20,7 @@ Welcome to the KAS wiki!
 - [Using hooks](wiki/Using hooks)
 - [Using hook bay](wiki/Using hook bay)
 - [Ressource transfer](wiki/Ressource transfer)
-- [Grabbing and locking parts](Grabbing and locking)
+- [Grabbing and locking parts](wiki/Grabbing and locking)
 
 ## Reference
 - [List of Parts](wiki/Parts)
