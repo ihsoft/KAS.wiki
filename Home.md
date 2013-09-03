@@ -25,7 +25,7 @@ Welcome to the KAS wiki!
 ## Reference
 - [List of Parts](wiki/Parts)
 - [Version History](wiki/Changelog)
-- [License](LICENSE.md)
+- [License](https://github.com/KospY/KAS/blob/master/LICENSE.md)
 - [API and Modules Documentation](wiki/APIModulesDocumentation)
 - [Known Issues](wiki/KnownIssues)
 
