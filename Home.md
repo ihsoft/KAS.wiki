@@ -17,8 +17,8 @@ Welcome to the KAS wiki!
 #### In flight
 
 - [Using connectors](wiki/Using connector)
-- [using hooks](wiki/Using hooks)
-- [using hook bay](wiki/Using hook bay)
+- [Using hooks](wiki/Using hooks)
+- [Using hook bay](wiki/Using hook bay)
 - [Ressource transfer](wiki/Ressource transfer)
 - [Grabbing and locking parts](Grabing & locking)
 
