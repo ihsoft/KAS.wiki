@@ -23,11 +23,11 @@ Welcome to the KAS wiki!
 - [Grabbing and locking parts](wiki/Grabbing and locking)
 
 ## Reference
-- [List of Parts](wiki/Parts)
-- [Version History](wiki/Changelog)
+- [List of parts](wiki/Parts)
+- [Version history](wiki/Changelog)
 - [License](https://github.com/KospY/KAS/blob/master/LICENSE.md)
-- [API and Modules Documentation](wiki/APIModulesDocumentation)
-- [Known Issues](wiki/KnownIssues)
+- [API and modules documentation](wiki/API and modules)
+- [Known issues](wiki/Known issues)
 
 ## See Also
 - [Forum Thread](http://forum.kerbalspaceprogram.com/showthread.php/25563-0-20-KAS-v0-3-1-Kerbal-Attachment-System)
