@@ -4,23 +4,23 @@ Welcome to the KAS wiki!
 - [Overview of KAS](wiki/Overview)
 - [Installation Instructions](wiki/Installation)
 - [Frequently Asked Questions](wiki/FAQ)
-- [Bug Reporting Guidelines](wiki/BugReporting)
+- [Bug Reporting Guidelines](wiki/Bug Reporting)
 
 ## How to use
 
 #### In editor
 
-- [Winches](wiki/Editor - Winches)
-- [Hook bay](wiki/Editor - Hook bay)
-- [Containers](wiki/Editor - Container)
+- [Configuring winches](wiki/Configuring winches)
+- [Configuring hook bay](wiki/Configuring hook bay)
+- [Configuring containers](wiki/Configuring container)
 
 #### In flight
 
-- [Using connectors](wiki/Flight - Connector)
-- [using hooks](wiki/Flight - Hooks)
-- [using hook bay](wiki/Flight - Hook bay)
-- [Ressource transfer](wiki/Flight - Ressource transfer)
-- [Grabbing and locking parts](wiki/Flight - Grabing & locking)
+- [Using connectors](wiki/Using connector)
+- [using hooks](wiki/Using hooks)
+- [using hook bay](wiki/Using hook bay)
+- [Ressource transfer](wiki/Ressource transfer)
+- [Grabbing and locking parts](Grabing & locking)
 
 ## Reference
 - [List of Parts](wiki/Parts)
