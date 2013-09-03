@@ -5,7 +5,6 @@ Welcome to the KAS wiki!
 - [Installation Instructions](wiki/Installation)
 - [Frequently Asked Questions](wiki/FAQ)
 - [Bug Reporting Guidelines](wiki/BugReporting)
-
 ## How to use
 
 #### In editor
