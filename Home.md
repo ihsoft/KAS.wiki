@@ -8,11 +8,14 @@ Welcome to the KAS wiki!
 
 ## How to use
 
-### In editor
+#### In editor
+
 - [Configuring winches](wiki/EditorWinch)
 - [Grabbing parts](wiki/EditorHookBay)
 - [Using containers](wiki/EditorContainer)
-### In flight
+
+#### In flight
+
 - [Using containers](wiki/EditorContainer)
 
 ## Reference
