@@ -1,5 +1,5 @@
 - As the camera is always aligned with the center of mass, using an heavy hook or extending it to a high length will move away the camera from the ship.
- - Leaving two ships attached in space are only safe when using a connector/port attachment in docked mode. Using an hook or the undocked mode are not supported and will never be. (engine limitation)
- - Avoid using warp or save/load with parts or eva hanging mid-air. That can destroy it due to how KSP handle atmospheric objects while warping.
- - Winch do not have any force contraint, so you can break a ship in half by retracting the cable if the hook is stuck with something. (Ex : attaching you own ship and retract the cable)
- - Cable renderer is 2D and not flexible.
+- Leaving two ships attached in space are only safe when using a connector/port attachment in docked mode. Using an hook or the undocked mode are not supported and will never be. (engine limitation)
+- Avoid using warp or save/load with parts or eva hanging mid-air. That can destroy it due to how KSP handle atmospheric objects while warping.
+- Winch do not have any force contraint, so you can break a ship in half by retracting the cable if the hook is stuck with something. (Ex : attaching you own ship and retract the cable)
+- Cable renderer is 2D and not flexible.
