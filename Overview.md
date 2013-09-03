@@ -1,5 +1,4 @@
-This mod introduce new gameplay mechanics by adding winches, hooks (magnet, grappling-hook, 
-anchor), containers, grabbable & attachable parts, constructible struts and pipes.
+This mod introduce new gameplay mechanics by adding winches, hooks (magnet/grappling-hook/anchor), containers, grabbable & attachable parts, constructible struts and pipes.
 
 It mainly focused to give some purpose to eva and can be used for many things :
 
