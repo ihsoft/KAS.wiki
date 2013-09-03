@@ -16,9 +16,8 @@ Welcome to the KAS wiki!
 - [Version History](wiki/Changelog)
 - [License](wiki/License)
 - [API and Modules Documentation](wiki/APIModulesDocumentation)
-- [Settings File Documentation](wiki/Settings)
-- [Known Non-Kethane Issues](wiki/Known Non–Kethane Issues)
+- [Known Issues](wiki/KnownIssues)
 
 ## See Also
-- [Forum Thread](http://forum.kerbalspaceprogram.com/showthread.php/23979-Kethane)
+- [Forum Thread](http://forum.kerbalspaceprogram.com/showthread.php/25563-0-20-KAS-v0-3-1-Kerbal-Attachment-System)
 - [Repository Readme](blob/master/README.md)
