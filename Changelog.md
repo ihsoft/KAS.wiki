@@ -13,7 +13,7 @@
 - Alone parts attached on the ground will no more disapear after a save/load/warp
 - Greatly reduced sounds radius of KAS parts
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
-- Removed the attraction effect of the magnet (performance and unnecessary complexity)
+- Removed the attraction effect of the magnet (better performance and unnecessary complexity)
 - Moved source code to Github and provided a licence 
 - Cleaned code and removed unused stuff
 - Misc fixes
