@@ -11,7 +11,7 @@
 - Grabbed parts will now be dropped before entering a pod instead of being destroyed
 - Using winch keyboard control key will no more give input to others winches nearby
 - Alone parts attached on the ground will no more disapear after a save/load/warp
-- KAS part sounds cannot be heared from kilometers anymore
+- Greatly reduced sounds radius of KAS parts
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
 - Removed the attraction effect of the magnet
 - Moved source code to Github and provided a licence 
