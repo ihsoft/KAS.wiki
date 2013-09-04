@@ -1,3 +1,23 @@
+#### 0.4 (? September 2013)
+- KSP 0.21 Compatibility
+- Added eva constructible struts and pipes 
+- Added containers for storing parts
+- Rewrited the magnet module to make it usable without a winch.
+- Added a configuration file (addModule.cfg) for adding grab/attach module to parts without modifying their .cfg file 
+- Some smallest stock parts are now natively grabable and storable in container
+- Stacked vertical winch is now surface attachable in the editor
+- Added a new ground attachable part (pylon) as support for creating pipes network
+- Fixed attach problem appearing when orbiting some planets (mun, minmus, etc...)
+- Grabbed parts will now be dropped before entering a pod instead of being destroyed
+- Using winch keyboard control key will no more give input to others winches of other vessels
+- Alone parts attached on the ground will no more disapear after a save/load/warp
+- KAS part sounds cannot be heared from kilometers anymore
+- Grab module now support multi-colliders parts (ladders, wheels, etc...)
+- Removed the attraction effect of the magnet
+- Moved source code to Github and provided a licence 
+- Cleaned code and removed unused stuff
+- Misc fixes
+
 #### 0.3.1 (29 May 2013)
 - Ignoring sound(s) or texture(s) not loaded (in case of a wrong installation directory), instead of messing up KAS parts behaviour
 - Warning message if a sounds or a texture is not found by the plugin. 
