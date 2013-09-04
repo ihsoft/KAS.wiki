@@ -4,7 +4,7 @@
 - Added containers for storing parts
 - Rewrited the magnet module to make it usable without a winch.
 - Added a configuration file (addModule.cfg) for adding grab/attach module to parts without modifying their .cfg file 
-- Some smallest stock parts are now natively grabable and storable in container
+- Some smallest stock parts are now natively grabbable and storable in container
 - Stacked vertical winch is now surface attachable in the editor
 - Added a new ground attachable part (pylon) as support for creating pipes network
 - Fixed attach problem appearing when orbiting some planets (mun, minmus, etc...)
