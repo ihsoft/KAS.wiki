@@ -9,7 +9,7 @@
 - Added a new placeholder part (pylon) as ground support for creating a network of pipes
 - Fixed attach problem appearing when orbiting some planets (mun, minmus, etc...)
 - Grabbed parts will now be dropped before entering a pod instead of being destroyed
-- Using winch keyboard control key will no more give input to others winches of other vessels
+- Using winch keyboard control key will no more give input to others winches nearby
 - Alone parts attached on the ground will no more disapear after a save/load/warp
 - KAS part sounds cannot be heared from kilometers anymore
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
