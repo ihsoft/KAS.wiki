@@ -10,7 +10,7 @@ If you're not sure if your issue is related, comment on the existing report firs
 Make sure you're encountering a bug and not just an intended aspect of the mod. For exemple, if a winch isn't working, make sure you have enough electrical power. 
 
 **Is it actually a KAS problem?**  
-See if the problem occurs if you uninstall KAS, and also see if it occurs when KAS is the *only* mod installed. Conflicts between KAS and other mods are rare. The most common cause of false conflict reports is running out of memory, so make sure that's not the case.
+See if the problem occurs if you uninstall KAS, and also see if it occurs when KAS is the *only* mod installed. For now, no conflicts has been reported between KAS and another mod, but it's always better to check if it's not the case.
 
 **Are you up-to-date?**  
 Only the latest version of KAS and the latest version of KSP are supported. Make sure both are completely up-to-date before filing a report.
