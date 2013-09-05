@@ -14,6 +14,7 @@
 - Greatly reduced sounds radius of KAS parts
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
 - Removed the attraction effect of the magnet (better performance and unnecessary complexity)
+- Removed the portable connector port and made the other one grabbable
 - Moved source code to Github and provided a licence 
 - Cleaned code and removed unused stuff
 - Misc fixes
