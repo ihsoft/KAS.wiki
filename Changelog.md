@@ -12,9 +12,10 @@
 - Using winch keyboard control key will no more give input to others winches nearby
 - Alone parts attached on the ground will no more disapear after a save/load/warp
 - Greatly reduced sounds radius of KAS parts
+- Part bay module now support multiple storage position
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
 - Removed the attraction effect of the magnet (better performance and unnecessary complexity)
-- Removed the portable connector port and made the other one grabbable
+- Removed the portable connector port and made the standard one grabbable
 - Moved source code to Github and provided a licence 
 - Cleaned code and removed unused stuff
 - Misc fixes
