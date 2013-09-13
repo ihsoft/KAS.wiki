@@ -11,6 +11,8 @@
 - Grabbed parts will now be dropped before entering a pod instead of being destroyed
 - Using winch keyboard control key will no more give input to others winches nearby
 - Alone parts attached on the ground will no more disapear after a save/load/warp
+- Added a "reaction wheel" in port for rotating stuff at the end of the cable (num1 and num3 keys)
+- Changed some default keyboard shortcut (num5 : retract, num2 : extend, etc..)
 - Greatly reduced sounds radius of KAS parts
 - Part bay module now support multiple storage position
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
