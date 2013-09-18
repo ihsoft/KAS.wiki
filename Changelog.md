@@ -9,7 +9,7 @@
 - Added a new placeholder part (pylon) as ground support for creating a network of pipes
 - Fixed attach problem appearing when orbiting some planets (mun, minmus, etc...)
 - Grabbed parts will now be dropped before entering a pod instead of being destroyed
-- Surface attach a grabbable part from eva now use stock node definition
+- Stock node definition are now used for surface attaching grabbable parts
 - Using winch keyboard control key will no more give input to others winches nearby
 - Alone parts attached on the ground will no more disapear after a save/load/warp
 - Added a "reaction wheel" in port parts for rotating stuff at the end of the cable (num1 and num3 keys)
