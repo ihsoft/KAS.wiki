@@ -6,7 +6,7 @@
 - Rewrited the magnet module to make it usable without a winch.
 - Added a configuration file for adding grab module to parts without modifying their original .cfg file 
 - Some smallest stock parts are now natively grabbable and storable in container (RCS Block, battery, etc...)
-- Added two radial winches (horizontal and vertical)
+- Added two new radial winches (horizontal and vertical)
 - Added a new part (pylon) as ground support for creating a network of pipes
 - Added a new part for attaching hook in a fixed position (hook support)
 - Grabbed part now move in accordance with the eva kerbal movement
