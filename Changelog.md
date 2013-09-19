@@ -27,7 +27,6 @@
 - Removed the portable connector port and made the standard one grabbable
 - Removed the hook bay as containers are now better for storing parts
 - Debug menu can be used by pressing a key combination instead of adding lines to part.cfg
-- Moved source code to Github and provided a licence 
 - Rewritten most of the modules, moved some to KSPAddon
 - Cleaned code and removed unused stuff
 - Misc fixes
