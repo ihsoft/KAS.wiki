@@ -1,5 +1,4 @@
 #### 0.4 (? September 2013)
-- KSP 0.21 Compatibility
 - Added eva constructible struts and pipes 
 - Added containers for storing parts
 - Rewrited the magnet module to make it usable without a winch.
