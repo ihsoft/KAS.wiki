@@ -9,7 +9,7 @@
 - Added two new radial winches (horizontal and vertical)
 - Added a new part (pylon) as ground support for attaching stuff (pipes, solar panels, batteries, etc...)
 - Added a new part for attaching a hook in a fixed position (hook support)
-- Grabbed part now move in accordance with the eva kerbal movement
+- Grabbed parts now move in accordance with the eva kerbal movement
 - Added a "reaction wheel" in port parts for rotating stuff at the end of the cable
 - Part bay module now support multiple storage position
 - Existing attach node are now used for surface attaching parts
