@@ -7,7 +7,7 @@
 - Added a configuration file for adding grab module to parts without modifying their original .cfg file 
 - Some smallest stock parts are now natively grabbable and storable in container (RCS Block, battery, etc...)
 - Added two new radial winches (horizontal and vertical)
-- Added a new part (pylon) as ground support for attaching stuff (network of pipes, solar panel support, etc...)
+- Added a new part (pylon) as ground support for attaching stuff (pipes, solar panels, batteries, etc...)
 - Added a new part for attaching hook in a fixed position (hook support)
 - Grabbed part now move in accordance with the eva kerbal movement
 - Added a "reaction wheel" in port parts for rotating stuff at the end of the cable
