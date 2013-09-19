@@ -3,22 +3,25 @@
 - Added eva constructible struts and pipes 
 - Added containers for storing parts
 - Rewrited the magnet module to make it usable without a winch.
-- Added a configuration file (addModule.cfg) for adding grab/attach module to parts without modifying their .cfg file 
+- Added a configuration file for adding grab module to parts without modifying their original .cfg file 
 - Some smallest stock parts are now natively grabbable and storable in container (RCS Block, battery, etc...)
 - Stacked vertical winch is now surface attachable in the editor
 - Added a new placeholder part (pylon) as ground support for creating a network of pipes
 - Fixed attach problem appearing when orbiting some planets (mun, minmus, etc...)
 - Grabbed parts will now be dropped before entering a pod instead of being destroyed
-- Stock node definition are now used for surface attaching grabbable parts
+- Existing attach node are now used for surface attaching parts
+- Grabbed part now move in accordance with the eva kerbal movement
 - Using winch keyboard control key will no more give input to others winches nearby
 - Alone parts attached on the ground will no more disapear after a save/load/warp
-- Added a "reaction wheel" in port parts for rotating stuff at the end of the cable (num1 and num3 keys)
-- Changed some default keyboard shortcut (num5 : retract, num2 : extend, etc..)
+- Added a "reaction wheel" in port parts for rotating stuff at the end of the cable
+- Changed some default keyboard shortcut
 - Greatly reduced sounds radius of KAS parts
 - Part bay module now support multiple storage position
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
 - Removed the attraction effect of the magnet (better performance and unnecessary complexity)
 - Removed the portable connector port and made the standard one grabbable
+- Added a setting file for configuring keyboard shortcuts
+- Debug menu is now more a part module and can be used by pressing a key combination
 - Moved source code to Github and provided a licence 
 - Cleaned code and removed unused stuff
 - Misc fixes
