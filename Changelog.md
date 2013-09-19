@@ -8,24 +8,25 @@
 - Added two radial winches (horizontal and vertical)
 - Added a new part (pylon) as ground support for creating a network of pipes
 - Added a new part for attaching hook in a fixed position (hook support)
-- Fixed attach problem appearing when orbiting some planets (mun, minmus, etc...)
-- Grabbed parts will now be dropped before entering a pod instead of being destroyed
-- Existing attach node are now used for surface attaching parts
 - Grabbed part now move in accordance with the eva kerbal movement
-- Using winch keyboard control key will no more give input to others winches nearby
-- Alone parts attached on the ground will no more disapear after a save/load/warp
 - Added a "reaction wheel" in port parts for rotating stuff at the end of the cable
-- Changed some default keyboard shortcut
+- Part bay module now support multiple storage position
+- Existing attach node are now used for surface attaching parts
+- Grab module now support multi-colliders parts (ladders, wheels, etc...)
+- Added a setting file for configuring keyboard shortcuts
 
 #####Bug Fixes and Tweaks
+- Fixed attach problem appearing when orbiting some planets (mun, minmus, etc...)
+- Grabbed parts will now be dropped before entering a pod instead of being destroyed
+- Using winch keyboard control key will no more give input to others winches nearby
+- Alone parts attached on the ground will no more disapear after a save/load/warp
 - Greatly reduced sounds radius of KAS parts
-- Part bay module now support multiple storage position
-- Grab module now support multi-colliders parts (ladders, wheels, etc...)
+- Changed some default keyboard shortcut
 - Removed the attraction effect of the magnet (better performance and unnecessary complexity)
 - Removed the portable connector port and made the standard one grabbable
-- Added a setting file for configuring keyboard shortcuts
-- Debug menu is now more a part module and can be used by pressing a key combination
+- Debug menu can be used by pressing a key combination instead of adding lines to part.cfg
 - Moved source code to Github and provided a licence 
+- Rewritten most of the modules, moved some to KSPAddon
 - Cleaned code and removed unused stuff
 - Misc fixes
 
