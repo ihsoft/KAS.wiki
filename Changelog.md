@@ -5,7 +5,8 @@
 - Added a configuration file for adding grab module to parts without modifying their original .cfg file 
 - Some smallest stock parts are now natively grabbable and storable in container (RCS Block, battery, etc...)
 - Added two radial winches (horizontal and vertical)
-- Added a new placeholder part (pylon) as ground support for creating a network of pipes
+- Added a new part (pylon) as ground support for creating a network of pipes
+- Added a new part for attaching hook in a fixed position (hook support)
 - Fixed attach problem appearing when orbiting some planets (mun, minmus, etc...)
 - Grabbed parts will now be dropped before entering a pod instead of being destroyed
 - Existing attach node are now used for surface attaching parts
