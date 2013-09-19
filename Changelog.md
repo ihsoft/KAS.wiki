@@ -1,4 +1,5 @@
 #### 0.4 (? September 2013)
+#####Features
 - Added eva constructible struts and pipes 
 - Added containers for storing parts
 - Rewrited the magnet module to make it usable without a winch.
@@ -15,6 +16,7 @@
 - Alone parts attached on the ground will no more disapear after a save/load/warp
 - Added a "reaction wheel" in port parts for rotating stuff at the end of the cable
 - Changed some default keyboard shortcut
+#####Bug Fixes and Tweaks
 - Greatly reduced sounds radius of KAS parts
 - Part bay module now support multiple storage position
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
