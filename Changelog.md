@@ -1,7 +1,7 @@
 #### 0.4 (? September 2013)
 #####Features
 - Added eva constructible struts and pipes 
-- Added containers for storing parts
+- Added containers for storing grabbable parts
 - Added supports for storing container on the ship
 - Rewrited the magnet module to make it usable without a winch.
 - Added a configuration file for adding grab module to parts without modifying their original .cfg file 
