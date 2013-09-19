@@ -16,6 +16,7 @@
 - Alone parts attached on the ground will no more disapear after a save/load/warp
 - Added a "reaction wheel" in port parts for rotating stuff at the end of the cable
 - Changed some default keyboard shortcut
+
 #####Bug Fixes and Tweaks
 - Greatly reduced sounds radius of KAS parts
 - Part bay module now support multiple storage position
