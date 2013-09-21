@@ -4,7 +4,7 @@ The KAS plugin exposes part modules (classes extending the KSP `PartModule` clas
 
 #### `KASModuleGrab`
 
-This module will add the possibility to grab and attach a part from Eva, and make it storable if needed.
+This module will add the possibility to grab and attach a part from Eva. It also make it storable in a container with the module `KASModuleContainer` or/and allow part to be mounted in another part using module `KASModulePartBay`
 
 Sample module configuration with the default values :
 ```
