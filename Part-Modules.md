@@ -1,5 +1,3 @@
-### Part Modules
-
 The KAS plugin exposes part modules (classes extending the KSP `PartModule` class) which can be used by other mods. The license details exactly which modules are allowed for use.
 
 #### `KASModuleGrab`
