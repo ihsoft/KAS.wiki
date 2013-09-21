@@ -38,3 +38,22 @@ detachSndPath = KAS/Sounds/detach
 
 - `evaPartPos `: Position of the grabbed part on eva
 - `evaPartRot `: Rotation of the grabbed part on eva
+- `customGroundPos`: 
+- `dropPartPos`: 
+- `dropPartRot`: 
+- `addPartMass`: 
+- `evaTransformName`: 
+- `storable`:
+- `storedSize`: 
+- `bayType`:
+- `bayNode`: 
+- `bayRot`:
+- `attachMaxDist`: 
+- `attachOnPart`:
+- `attachOnEva`:
+- `attachOnStatic`:
+- `attachSendMsgOnly`:
+- `grabSndPath`:
+- `attachPartSndPath`:
+- `attachStaticSndPath`:
+- `detachSndPath`:
