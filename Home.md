@@ -22,11 +22,14 @@ Welcome to the KAS wiki!
 - [Ressource transfer](wiki/Ressource transfer)
 - [Grabbing and locking parts](wiki/Grabbing and locking)
 
+## Modding
+- [Part modules](wiki/Part modules)
+- [API](wiki/API)
+
 ## Reference
 - [List of parts](wiki/Parts)
 - [Version history](wiki/Changelog)
 - [License](https://github.com/KospY/KAS/blob/master/LICENSE.md)
-- [API and modules documentation](wiki/API and modules)
 - [Known issues](wiki/Known issues)
 
 ## See Also
