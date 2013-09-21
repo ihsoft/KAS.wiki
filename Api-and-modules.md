@@ -38,9 +38,9 @@ detachSndPath = KAS/Sounds/detach
 
 - `evaPartPos `: Position of the grabbed part on eva
 - `evaPartRot `: Rotation of the grabbed part on eva
-- `customGroundPos`: 
-- `dropPartPos`: 
-- `dropPartRot`: 
+- `customGroundPos`: If true, dropped part on the ground will move according to dropPartPos and dropPartRot. 
+- `dropPartPos`: Position when dropped on ground
+- `dropPartRot`: Rotation when dropped on ground
 - `addPartMass`: 
 - `evaTransformName`: 
 - `storable`:
