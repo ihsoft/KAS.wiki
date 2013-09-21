@@ -5,7 +5,6 @@ The KAS plugin exposes part modules (classes extending the KSP `PartModule` clas
 #### `KASModuleGrab`
 
 This module will add the possibility to grab, attach, store and mount a part from Eva. 
-It also define if a part is storable in a container using the module `KASModuleContainer` and allow or not the part to be mounted in another part using module `KASModulePartBay`
 
 Sample module configuration with the default values :
 ```
@@ -38,22 +37,22 @@ detachSndPath = KAS/Sounds/detach
 
 - `evaPartPos `: Position of the grabbed part on eva
 - `evaPartRot `: Rotation of the grabbed part on eva
-- `customGroundPos`: If true, dropped part on the ground will move according to dropPartPos and dropPartRot. 
+- `customGroundPos`: If true, dropped part on the ground will move according to dropPartPos and dropPartRot 
 - `dropPartPos`: Position when dropped on ground
 - `dropPartRot`: Rotation when dropped on ground
-- `addPartMass`: 
-- `evaTransformName`: 
-- `storable`:
-- `storedSize`: 
-- `bayType`:
-- `bayNode`: 
-- `bayRot`:
-- `attachMaxDist`: 
-- `attachOnPart`:
-- `attachOnEva`:
-- `attachOnStatic`:
-- `attachSendMsgOnly`:
-- `grabSndPath`:
-- `attachPartSndPath`:
-- `attachStaticSndPath`:
-- `detachSndPath`:
+- `addPartMass`: If true, part mass will be added to the kerbal eva on grab
+- `evaTransformName`: Name of the transform used for attaching the part
+- `storable`: If true, the part can be stored in a container using the module `KASModuleContainer`
+- `storedSize`: Size of the part in the container
+- `bayType`: Allow part to be mounted on another part using the module `KASModulePartBay`, type name must be the same
+- `bayNode`: Attach node used on the part for mounting it in another part using the module `KASModulePartBay`
+- `bayRot`: Rotation of the part mounted
+- `attachMaxDist`: Max attach distance from kerbal eva
+- `attachOnPart`: Allow part to be attached on another part
+- `attachOnEva`: Allow part to be attached on kerbal eva
+- `attachOnStatic`: Allow part to be attached on a static object (buildings, ground, etc...)
+- `attachSendMsgOnly`: If true, only a message will be send to others module on attach.
+- `grabSndPath`: File path of the sound file used when the part is Grabbed
+- `attachPartSndPath`: File path of the sound file used when the part is attached to another one
+- `attachStaticSndPath`: File path of the sound file used when the part is static attached
+- `detachSndPath`: File path of the sound file used when the part is detached 
