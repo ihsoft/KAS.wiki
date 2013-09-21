@@ -11,14 +11,13 @@ Welcome to the KAS wiki!
 #### In editor
 
 - [Configuring winches](wiki/Configuring winches)
-- [Configuring hook bay](wiki/Configuring hook bay)
-- [Configuring containers](wiki/Configuring container)
+- [Configuring containers](wiki/Configuring containers)
 
 #### In flight
 
-- [Using connectors](wiki/Using connector)
+- [Using winches](wiki/Using winches)
 - [Using hooks](wiki/Using hooks)
-- [Using hook bay](wiki/Using hook bay)
+- [Using containers](wiki/Using containers)
 - [Ressource transfer](wiki/Ressource transfer)
 - [Grabbing and locking parts](wiki/Grabbing and locking)
 
