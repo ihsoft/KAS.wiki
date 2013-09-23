@@ -11,7 +11,7 @@ MODULE
 name = KASModuleGrab			
 evaPartPos = (0.0, 0.0, 0.0)		
 evaPartDir = (0,0,1)
-attachNodeName = 'null'
+attachNodeName = `null`
 customGroundPos = false
 dropPartPos = (0.0, 0.0, 0.0)		
 dropPartRot = (0.0, 0.0, 0.0)	
@@ -20,7 +20,7 @@ addPartMass = true
 evaTransformName = jetpackCollider
 storable = false
 storedSize = 1
-bayType = 'null'
+bayType = `null`
 bayNode = top
 bayRot  = (0, 0, 0)
 attachMaxDist = 2
@@ -35,8 +35,8 @@ detachSndPath = KAS/Sounds/detach
 }
 ```
 
-- `evaPartPos `: Position of the grabbed part on eva
-- `evaPartRot `: Rotation of the grabbed part on eva
+- `evaPartPos`: Position of the grabbed part on eva
+- `evaPartRot`: Rotation of the grabbed part on eva
 - `customGroundPos`: If true, dropped part on the ground will move according to dropPartPos and dropPartRot 
 - `dropPartPos`: Position when dropped on ground
 - `dropPartRot`: Rotation when dropped on ground
