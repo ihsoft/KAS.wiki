@@ -13,7 +13,8 @@
 - Added a "reaction wheel" to connector ports for rotating winch attached part
 - Part bay module now support multiple storage position
 - Existing attach node on parts are now used for grab and attach
-- Attach mode now correctly align the part by default to the current target orientation.
+- Attach mode now align the part to the target orientation by default.
+- Added a physicJoint option in the config file for enabling physic between eva and grabbed part.
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
 - Added a setting file for configuring keyboard shortcuts
 
