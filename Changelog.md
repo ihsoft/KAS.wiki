@@ -12,7 +12,8 @@
 - Grabbed parts now move in accordance with the eva kerbal movement
 - Added a "reaction wheel" to connector ports for rotating winch attached part
 - Part bay module now support multiple storage position
-- Existing attach node on parts are now used for surface attaching
+- Existing attach node on parts are now used for grab and attach
+- Attach mode now correctly align the part by default to the current target orientation.
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
 - Added a setting file for configuring keyboard shortcuts
 
