@@ -58,3 +58,36 @@ detachSndPath = KAS/Sounds/detach
 - `attachPartSndPath`: File path of the sound file used when the part is attached to another one
 - `attachStaticSndPath`: File path of the sound file used when the part is static attached
 - `detachSndPath`: File path of the sound file used when the part is detached 
+
+#### `KASModuleWinch`
+
+This module will make the part act like a winch.
+
+Sample module configuration with the default values :
+```
+MODULE
+{
+maxLenght = 50
+cableSpring = 1000
+cableDamper = 0.1
+cableWidth = 0.04
+motorMaxSpeed = 1
+motorAcceleration = 0.01
+powerDrain = 0.5
+releaseOffset = 1
+headTransformName = head
+headPortNodeName = portNode
+connectedPortNodeName = bottom
+winchAnchorNodeName = anchorNode
+evaGrabHeadPos = (0.05, 0.01, -0.11)
+evaGrabHeadDir = (0,0,1)
+evaDropHeadPos = (0.05, 0.01, -0.16)
+evaDropHeadRot = (180.0, 0.0, 0.0)
+ejectEnabled = true
+ejectForce = 20
+lockMinDist = 0.08
+lockMinFwdDot = 0.90
+}
+```
+
+- `maxLenght`: Max lenght of the cable 
