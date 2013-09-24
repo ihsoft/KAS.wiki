@@ -90,4 +90,20 @@ lockMinFwdDot = 0.90
 }
 ```
 
-- `maxLenght`: Max lenght of the cable 
+- `maxLenght`: Max lenght of the cable
+- `cableSpring`: Spring force used to keep the winch mount and the hook together
+- `cableDamper`: Damper force used to dampen the spring force
+- `cableWidth`: Width of the cable.
+- `motorMaxSpeed`: Extend and retract max speed of the cable
+- `motorAcceleration`:  
+- `powerDrain`: Power consumption when the winch is used
+- `releaseOffset`: 
+- `headTransformName`: Name of the head transform in the model
+- `headPortNodeName`:  
+- `connectedPortNodeName`:   
+- `anchorNodeName`: Name of the anchor gameobject in unity, where the cable start
+
+- `ejectEnabled`: Enable/disable the eject feature
+- `ejectForce`: Ejection force of the connector (apply only when ejectEnabled = true)
+- `lockMinDist`: Minimum connector distance needed for lock (not used with a hook or if the connector is not plugged)
+- `lockMinFwdDot`: Minimum connector alignement needed for lock (1 is perfectly aligned, not used with a hook or if the connector is not plugged) 
