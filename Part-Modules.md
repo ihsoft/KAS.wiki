@@ -10,7 +10,7 @@ MODULE
 {
 name = KASModuleGrab			
 evaPartPos = (0.0, 0.0, 0.0)		
-evaPartDir = (0,0,1)
+evaPartDir = (0,0,-1)
 attachNodeName = null
 customGroundPos = false
 dropPartPos = (0.0, 0.0, 0.0)		
@@ -81,7 +81,7 @@ headPortNodeName = portNode
 connectedPortNodeName = bottom
 anchorNodeName = anchorNode
 evaGrabHeadPos = (0.05, 0.01, -0.11)
-evaGrabHeadDir = (0,0,1)
+evaGrabHeadDir = (0,0,-1)
 evaDropHeadPos = (0.05, 0.01, -0.16)
 evaDropHeadRot = (180.0, 0.0, 0.0)
 ejectEnabled = true
