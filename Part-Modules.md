@@ -67,6 +67,7 @@ Sample module configuration with the default values :
 ```
 MODULE
 {
+name = KASModuleWinch
 maxLenght = 50
 cableSpring = 1000
 cableDamper = 0.1
