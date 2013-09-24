@@ -14,7 +14,8 @@ evaPartDir = (0,0,1)
 attachNodeName = null
 customGroundPos = false
 dropPartPos = (0.0, 0.0, 0.0)		
-dropPartRot = (0.0, 0.0, 0.0)	
+dropPartRot = (0.0, 0.0, 0.0)
+physicJoint = false	
 addPartMass = true
 evaTransformName = jetpackCollider
 storable = false
@@ -40,7 +41,8 @@ detachSndPath = KAS/Sounds/detach
 - `customGroundPos`: If true, dropped part on the ground will move according to dropPartPos and dropPartRot 
 - `dropPartPos`: Position when dropped on ground
 - `dropPartRot`: Rotation in degree when dropped on ground
-- `addPartMass`: If true, part mass will be added to the kerbal eva on grab
+- `physicJoint`: If true, a physic joint will be used on grab between eva and part. Be aware that the control of the eva may be much more difficult if not impossible. (especially using eva RCS)
+- `addPartMass`: If true, part mass will be added to the kerbal eva on grab (only if `physicJoint` = false)
 - `evaTransformName`: Name of the transform used for attaching the part
 - `storable`: If true, the part can be stored in a container using the module `KASModuleContainer`
 - `storedSize`: Size of the part in the container
