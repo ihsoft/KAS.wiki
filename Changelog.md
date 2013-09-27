@@ -13,6 +13,8 @@
 - Added a "reaction wheel" to connector ports for rotating winch attached part
 - Part bay module now support multiple storage position
 - Existing attach node on parts are now used for grab and attach
+- Winch speed can now be changed from the winch GUI.
+- Winch now have an acceleration effect
 - Attach mode now align the part to the target orientation by default.
 - Added an option in the config file for enabling physic joint between eva and grabbed part.
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
