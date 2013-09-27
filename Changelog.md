@@ -15,6 +15,7 @@
 - Existing attach node on parts are now used for grab and attach
 - Winch speed can now be changed from the winch GUI.
 - Winch now have an acceleration effect
+- Kerbal EVA can attach to a winch while a part is grabbed.
 - Attach mode now align the part to the target orientation by default.
 - Added an option in the config file for enabling physic joint between eva and grabbed part.
 - Grab module now support multi-colliders parts (ladders, wheels, etc...)
