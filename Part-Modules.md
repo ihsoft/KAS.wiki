@@ -73,6 +73,7 @@ cableSpring = 1000
 cableDamper = 0.1
 cableWidth = 0.04
 motorMaxSpeed = 1
+motorMinSpeed = 0.01
 motorAcceleration = 0.01
 powerDrain = 0.5
 releaseOffset = 1
@@ -95,7 +96,8 @@ lockMinFwdDot = 0.90
 - `cableSpring`: Spring force used to keep the winch mount and the hook together
 - `cableDamper`: Damper force used to dampen the spring force
 - `cableWidth`: Width of the cable.
-- `motorMaxSpeed`: Extend and retract max speed of the cable
+- `motorMaxSpeed`: Max speed of the winch on extend/retract
+- `motorMinSpeed`: Min speed of the winch on extend/retract
 - `motorAcceleration`:  
 - `powerDrain`: Power consumption when the winch is used
 - `releaseOffset`: 
