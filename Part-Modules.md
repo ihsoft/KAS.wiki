@@ -98,14 +98,17 @@ lockMinFwdDot = 0.90
 - `cableWidth`: Width of the cable.
 - `motorMaxSpeed`: Max speed of the winch on extend/retract
 - `motorMinSpeed`: Min speed of the winch on extend/retract
-- `motorAcceleration`:  
+- `motorAcceleration`:  Acceleration of the winch motor
 - `powerDrain`: Power consumption when the winch is used
-- `releaseOffset`: 
-- `headTransformName`: Name of the head transform in the model
-- `headPortNodeName`:  
-- `connectedPortNodeName`:   
-- `anchorNodeName`: Name of the anchor gameobject in unity, where the cable start
-
+- `releaseOffset`: Cable max lenght added to the physic spring joint on release. 
+- `headTransformName`: Name of the cable head transform in the model (the connector).
+- `headPortNodeName`: Name of the node gameobject used to determine the position/rotation of the head plugged (this gameobject must be child of the head transform)
+- `connectedPortNodeName`: Name of the attach node where the connector port / hook will be attached.
+- `anchorNodeName`: Name of the node gameobject used to determine where the cable start
+- `evaGrabHeadPos`: Head position on the kerbal EVA when grabbed
+- `evaGrabHeadDir`: Head direction on the kerbal EVA when grabbed
+- `evaDropHeadPos`: Head position on the kerbal EVA on drop
+- `evaDropHeadRot`: Head rotation on the kerbal EVA on drop
 - `ejectEnabled`: Enable/disable the eject feature
 - `ejectForce`: Ejection force of the connector (apply only when ejectEnabled = true)
 - `lockMinDist`: Minimum connector distance needed for lock (not used with a hook or if the connector is not plugged)
