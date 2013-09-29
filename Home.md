@@ -1,4 +1,4 @@
-Welcome to the KAS wiki!
+Welcome to the KAS wiki !
 
 ## Getting Started
 - [Overview of KAS](wiki/Overview)
