@@ -105,6 +105,7 @@ motorAcceleration = 0.01
 powerDrain = 0.5
 releaseOffset = 1
 headTransformName = head
+headMass = 0.01
 headPortNodeName = portNode
 connectedPortNodeName = bottom
 anchorNodeName = anchorNode
@@ -129,6 +130,7 @@ lockMinFwdDot = 0.90
 - `powerDrain`: Power consumption when the winch is used
 - `releaseOffset`: Cable max lenght added to the physic spring joint on release. 
 - `headTransformName`: Name of the cable head transform in the model (the connector).
+- `headMass`: Mass of the head/connector transform. Cannot exceed the winch mass otherwise it will be ignored
 - `headPortNodeName`: Name of the node gameobject used to determine the position/rotation of the head plugged (this gameobject must be child of the head transform)
 - `connectedPortNodeName`: Name of the attach node where the connector port / hook will be attached.
 - `anchorNodeName`: Name of the node gameobject used to determine where the cable start
