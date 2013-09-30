@@ -18,7 +18,7 @@ Rotate right connected port : `Numpad 3`
 Hook action : `Numpad 0`  
 Eject : `Numpad .`  
 
-In Eva with the connector Grabbed :  
+In Eva with a connector Grabbed :  
 Retract cable : `I`   
 Extend cable : `K`   
 
