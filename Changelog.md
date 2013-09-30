@@ -3,6 +3,7 @@
 - Added eva constructible struts and pipes 
 - Added containers for storing grabbable parts
 - Added supports for storing containers on the ship
+- Winch & connector are now merged into the same part
 - Rewrited the magnet module to make it usable without a winch.
 - Added a configuration file for adding grab module to parts without modifying their original .cfg file 
 - Some smallest stock parts are now natively grabbable and storable in container (RCS Block, battery, etc...)
