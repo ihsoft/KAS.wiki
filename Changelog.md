@@ -1,4 +1,4 @@
-#### 0.4 (30 September 2013)
+#### 0.4.0 (30 September 2013)
 #####Features
 - Added eva constructible struts and pipes 
 - Added containers for storing grabbable parts
