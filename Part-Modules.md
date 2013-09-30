@@ -86,6 +86,31 @@ MODULE
 - `attachNode`: Name of the attach node used to determine the slot position and rotation
 - `type`: Determine the type of part allowed, related to the bayType value set in the `KASModuleGrab`. Can be added several times to allow multiple parts.
 
+#### `KASModuleContainer`
+
+This module will make the part be a container.  
+
+Sample module configuration with the default values :
+```
+MODULE
+{
+	name = KASModuleContainer
+	maxSize = 40
+        maxOpenDistance = 2
+        sndStorePath = KAS/Sounds/hookBayStore
+        sndOpenPath = KAS/Sounds/containerOpen
+        sndClosePath = KAS/Sounds/containerClose
+        bipWrongSndPath = KAS/Sounds/bipwrong
+}
+```
+
+- `maxSize`: 
+- `maxOpenDistance`: 
+- `sndStorePath`: 
+- `sndOpenPath`: 
+- `sndClosePath`: 
+- `bipWrongSndPath`: 
+
 #### `KASModuleWinch`
 
 This module will make the part act like a winch.
