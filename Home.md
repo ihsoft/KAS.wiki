@@ -10,7 +10,7 @@ Welcome to the KAS wiki !
 
 #### In editor
 
-(In construction)
+- [Edit containers](wiki/Edit containers)
 
 #### In flight
 
