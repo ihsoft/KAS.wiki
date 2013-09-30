@@ -1,6 +1,6 @@
 ### Grabbing / attaching
 
-Grab a part : G  
+Grab a part : 'G'  
 Grab a winch connector : Y   
 Attach mode (with a part grabbed) : H  
 
