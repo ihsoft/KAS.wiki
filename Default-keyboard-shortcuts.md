@@ -1,8 +1,8 @@
 ### Grabbing / attaching
 
-Grab a part : G 
-Grab a winch connector : Y 
-Attach mode (with a part grabbed) : H 
+Grab a part : G  
+Grab a winch connector : Y   
+Attach mode (with a part grabbed) : H  
 
 In attach mode : 
 Rotate left : B 
