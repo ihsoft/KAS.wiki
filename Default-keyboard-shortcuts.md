@@ -19,5 +19,5 @@ Hook action : `Numpad 0`
 Eject : `Numpad .`  
 
 In Eva with the connector Grabbed :  
-Retract cable : I   
-Extend cable : K   
+Retract cable : `I`   
+Extend cable : `K`   
