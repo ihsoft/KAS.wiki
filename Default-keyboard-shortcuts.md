@@ -22,6 +22,6 @@ In Eva with the connector Grabbed :
 Retract cable : `I`   
 Extend cable : `K`   
 
-### Winches
+### Misc
 
 Configuration menu : `CTRL + K`
