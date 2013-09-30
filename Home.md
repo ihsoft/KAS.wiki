@@ -14,6 +14,7 @@ Welcome to the KAS wiki !
 
 #### In flight
 
+- [Default Keyboard Shortcuts](wiki/Default Keyboard Shortcuts)
 - [Ressource transfer](wiki/Ressource transfer)
 - [Grabbing and locking parts](wiki/Grabbing and locking)
 
