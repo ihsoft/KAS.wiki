@@ -24,4 +24,4 @@ Extend cable : `K`
 
 ### Misc
 
-Configuration menu : `CTRL + K`
+Configuration menu (debug/cheat) : `CTRL + K`
