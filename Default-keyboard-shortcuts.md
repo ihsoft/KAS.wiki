@@ -21,3 +21,7 @@ Eject : `Numpad .`
 In Eva with the connector Grabbed :  
 Retract cable : `I`   
 Extend cable : `K`   
+
+### Winches
+
+Configuration menu : `CTRL + K`
