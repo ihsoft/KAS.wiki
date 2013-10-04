@@ -11,7 +11,7 @@
 - Removed pipe and strut tube renderer from attach pointer
 - Attaching a pipe or strut linked now unlink automatically
 - Struts now use the correct texture
-- Adjusted the docking behaviour 
+- Adjusted the coupling behaviour 
 
 #### 0.4.0 (1 October 2013)
 #####Features
