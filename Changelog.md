@@ -1,3 +1,18 @@
+#### 0.4.1 (4 October 2013)
+
+#####Bug Fixes 
+- Container mass are now correctly calculated
+- Hopefully fixed under ground part spawning bug after warping/loading
+- Universe will no more vanish when the coupled vessel was the active vessel (can happen with winches)
+- Universe will no more vanish sometimes after loading
+- Ground attached object now re-attach correctly to the ground after save/load
+- Added a warning message in log if heightFromTerrain get negative (just in case, related to under ground part spawning) 
+- Fixed winch connector which disconnects after a save/load
+- Removed pipe and strut tube renderer from attach pointer
+- Attaching a pipe or strut linked now unlink automatically
+- Struts now use the correct texture
+- Adjusted the docking behaviour 
+
 #### 0.4.0 (1 October 2013)
 #####Features
 - Added eva constructible struts and pipes 
