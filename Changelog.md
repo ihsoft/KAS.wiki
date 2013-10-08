@@ -1,3 +1,17 @@
+#### 0.4.2 (8 October 2013)
+
+#####Bug Fixes 
+- Grabbing and attaching hooks is now working correctly
+- Magnet cannot be attached without a power source anymore
+- Added a new button on the connector for mounting the hook whithout dropping it
+- Attach node on the horizontal stack winch are now correctly placed
+- Winches GUI cannot be opened anymore with the "P" key when no winches are present on the vessel
+- Debug warning message "...heightFromTerrain are negative..." do not show up anymore when vessel are not landed
+- Changed shortcut key numpad "." (eject) to numpad 8 as it was already used for showing/hidding the navball
+- Magnet on/off context menu are now hidden when the part is grabbed
+- Moved some stuff in the code
+- Added the last module I worked on (prototype state, no part yet)
+
 #### 0.4.1 (4 October 2013)
 
 #####Bug Fixes 
