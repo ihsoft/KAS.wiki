@@ -1,7 +1,7 @@
 #### 0.4.3 (16 October 2013)
 
 #####Bug Fixes 
-- Attach pointer will no more disapear (for exemple after going to the map mode)
+- Attach pointer will no more disappear (for exemple after going to the map mode)
 - Winches control key on warp are now disabled to avoid issues (mainly explosions)
 - Warping with an hook or a part attached at a high velocity (in space) will no more cause explosions
 - Warping with a part grabbed is now fixed (freezed kerbal)
