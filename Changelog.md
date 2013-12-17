@@ -1,3 +1,14 @@
+#### 0.4.5 (17 December 2013)
+- Added parts to the stock tech tree.
+- Updated module info strings in the editor part tooltips. Most of the strings have been simplified.
+- EVA must be in range of both the source and destination in order to attach a part.
+- The attach pointer will only turn yellow (indicating out-of-range) if the target surface is valid.
+- "Drop" and "Grab" buttons will correctly change state in open context menus.
+- Pipes and struts can no longer be linked while a Kerbal is carrying one end.
+
+#### 0.4.4 (16 October 2013)
+- The container editor will only show parts that have been unlocked when in career mode.
+
 #### 0.4.3 (16 October 2013)
 
 #####Bug Fixes 
