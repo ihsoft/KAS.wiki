@@ -9,6 +9,7 @@ Sample module configuration with the default values :
 MODULE
 {
 name = KASModuleGrab			
+evaTransformName = jetpackCollider
 evaPartPos = (0.0, 0.0, 0.0)		
 evaPartDir = (0,0,-1)
 attachNodeName = null
@@ -17,7 +18,6 @@ dropPartPos = (0.0, 0.0, 0.0)
 dropPartRot = (0.0, 0.0, 0.0)
 physicJoint = false	
 addPartMass = true
-evaTransformName = jetpackCollider
 storable = false
 storedSize = 1
 bayType = null
@@ -35,15 +35,16 @@ detachSndPath = KAS/Sounds/detach
 }
 ```
 
-- `evaPartPos`: Position of the grabbed part on eva
-- `evaPartDir`: Direction of the grabbed part on eva
+- `evaTransformName`: Name of the transform used for attaching the part to EVA.
+- `evaPartPos`: Position of the grabbed part relative to the transform.
+- `evaPartDir`: Direction of the grabbed part. Specified relative to the transform as the normal of an imaginary surface the part is surface-attached to.
+   * Tuning the position and direction can require a lot of trial and error, so KAS provides an in-game debug GUI for doing that. To activate, press `Ctrl-K` in flight, then `Ctrl-click` the part you are testing. The window enables you to tweak the parameters on the fly, and you just need to drop and re-grab the part for them to take effect. To avoid confusion, make sure you are working with only one part at a time.
 - `attachNodeName`: Name of the attach node used as reference, if not set the surface node will be used
 - `customGroundPos`: If true, dropped part on the ground will move according to dropPartPos and dropPartRot 
 - `dropPartPos`: Position when dropped on ground (only if `customGroundPos` = true)
 - `dropPartRot`: Rotation in degree when dropped on ground (only if `customGroundPos` = true)
 - `physicJoint`: If true, a physic joint will be used on grab between eva and part. Be aware that the control of the eva may be much more difficult if not impossible. (especially using eva RCS)
 - `addPartMass`: If true, part mass will be added to the kerbal eva on grab (only if `physicJoint` = false)
-- `evaTransformName`: Name of the transform used for attaching the part
 - `storable`: If true, the part can be stored in a container using the module `KASModuleContainer`
 - `storedSize`: Size of the part in the container
 - `bayType`: Allow part to be mounted on another part using the module `KASModulePartBay`, type name must be the same
