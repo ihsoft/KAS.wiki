@@ -19,6 +19,7 @@ dropPartRot = (0.0, 0.0, 0.0)
 physicJoint = false	
 addPartMass = true
 storable = false
+stateless = true
 storedSize = 1
 bayType = null
 bayNode = top
@@ -46,6 +47,7 @@ detachSndPath = KAS/Sounds/detach
 - `physicJoint`: If true, a physic joint will be used on grab between eva and part. Be aware that the control of the eva may be much more difficult if not impossible. (especially using eva RCS)
 - `addPartMass`: If true, part mass will be added to the kerbal eva on grab (only if `physicJoint` = false)
 - `storable`: If true, the part can be stored in a container using the module `KASModuleContainer`
+- `stateless`: If true (default), the container stores just a counter for parts of this type. Otherwise, when you store a used part from EVA it will save the whole state. Since this bloats the persistence file, only use false for parts that need it, like resource containers, single use parts or similar.
 - `storedSize`: Size of the part in the container
 - `bayType`: Allow part to be mounted on another part using the module `KASModulePartBay`, type name must be the same
 - `bayNode`: Attach node used on the part for mounting it in another part using the module `KASModulePartBay`
