@@ -7,7 +7,7 @@
 - The medium dish antenna can now be grabbed and stored.
 - Winch heads are now properly dropped when boarding a vessel.
 - Tweaked rover wheel placement when held on EVA.
-- Implemented [CompatibiltyChecker (version 2)](http://forum.kerbalspaceprogram.com/threads/65395-Voluntarily-Locking-Plugins-to-a-Particular-KSP-Version?p=901682&viewfull=1#post901682) warnings.
+- Implemented [CompatibilityChecker (version 2)](http://forum.kerbalspaceprogram.com/threads/65395-Voluntarily-Locking-Plugins-to-a-Particular-KSP-Version?p=901682&viewfull=1#post901682) warnings.
 - Fixed an issue where pipe colliders would exist transiently. This removes the small camera jump when linking pipes, and it may prevent spontaneous base explosions.
 - Fixed an issue where unlinking a pipe cycle would break things.
 - The control state of the largest vessel is preserved when two vessels are connected.
