@@ -1,5 +1,6 @@
 ### 0.4.7 (1 April 2014)
 - Pipes can now be used as fuel lines.
+- Stack winches consistently let stack fuel flow through if and only if the head is fully pulled in and locked.
 - Fixed an issue with the horizontal stack winch's attach node.
 - Fixed winches being permanently broken by non-port parts attached to the head node. This now allows using a decoupler to continue the stack.
 - Fixed some explosions when saving and then loading vessels with undocked mode winches in orbit.
