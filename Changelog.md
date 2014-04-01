@@ -1,6 +1,9 @@
 ### 0.4.7 (1 April 2014)
 - Pipes can now be used as fuel lines.
 - Fixed an issue with the horizontal stack winch's attach node.
+- Fixed winches being permanently broken by non-port parts attached to the head node. This now allows using a decoupler to continue the stack.
+- Fixed some explosions when saving and then loading vessels with undocked mode winches in orbit.
+- Fixed a serious crash when attaching a port with a plugged winch head to the same vessel as the winch.
 
 ### 0.4.6 (16 February 2014)
 - Parts can now be rotated around three axes while being attached. The default key bindings still rotate around the Z axis. Hold left alt to instead rotate around the X axis, and hold right alt for the Y axis.
