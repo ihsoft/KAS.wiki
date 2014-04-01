@@ -1,3 +1,7 @@
+### 0.4.7 (1 April 2014)
+- Pipes can now be used as fuel lines.
+- Fixed an issue with the horizontal stack winch's attach node.
+
 ### 0.4.6 (16 February 2014)
 - Parts can now be rotated around three axes while being attached. The default key bindings still rotate around the Z axis. Hold left alt to instead rotate around the X axis, and hold right alt for the Y axis.
 - Part state is now preserved when parts are stored in containers. This means resource levels are stored as expected, and properties like whether solar panels have broken are also preserved. The mass of the container takes stored resource mass into account. Note that part statefulness must be enabled in the grab module config.
