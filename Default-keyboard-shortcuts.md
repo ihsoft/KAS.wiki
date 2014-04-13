@@ -9,6 +9,7 @@ _Note that the `G` grab key only works when there is just on grabable part aroun
 In attach mode :   
 Rotate left : `B`  
 Rotate right  : `N`  
+Hold `Left Alt` or `Right Alt` while pressing these to rotate in the other two directions.
 
 ### Winches
 
