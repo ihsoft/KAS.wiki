@@ -4,7 +4,7 @@ Grab a part : `G`
 Grab a winch connector : `Y`   
 Attach mode (with a part grabbed) : `H`  
 
-_Note that the `G` grab key only works when there is just on grabable part around. Most of the time, you will need to right-click on the part you want to grab, and select "Grab" from the GUI._
+_Note that the `G` grab key only works when there is just one grabable part around. Most of the time, you will need to right-click on the part you want to grab, and select "Grab" from the GUI._
 
 In attach mode :   
 Rotate left : `B`  
