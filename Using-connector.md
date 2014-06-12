@@ -1,1 +1,1 @@
-![A](http://i.imgur.com/TkU4GRx.png)
+<img style="float: right" src="http://i.imgur.com/TkU4GRx.png" />
