@@ -36,7 +36,7 @@ detachSndPath = KAS/Sounds/detach
 }
 ```
 
-- `evaTransformName`: Name of the transform used for attaching the part to EVA.
+- `evaTransformName`: Name of the transform used for attaching the part to EVA. Can be "jetpackCollider" or "helmetCollider", 
 - `evaPartPos`: Position of the grabbed part relative to the transform.
 - `evaPartDir`: Direction of the grabbed part. Specified relative to the transform as the normal of an imaginary surface the part is surface-attached to.
    * Tuning the position and direction can require a lot of trial and error, so KAS provides an in-game debug GUI for doing that. To activate, press `Ctrl-K` in flight, then `Ctrl-click` the part you are testing. The window enables you to tweak the parameters on the fly, and you just need to drop and re-grab the part for them to take effect. To avoid confusion, make sure you are working with only one part at a time.
