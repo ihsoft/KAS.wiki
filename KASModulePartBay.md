@@ -1,5 +1,3 @@
-The KAS plugin exposes part modules (classes extending the KSP `PartModule` class) which can be used by other mods.
-
 #### `KASModulePartBay`
 
 This module will allow a part using the module `KASModuleGrab` to be mounted in. 
