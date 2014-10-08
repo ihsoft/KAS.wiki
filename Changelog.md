@@ -1,3 +1,24 @@
+### 0.4.9 (1 September 2014)
+◾KSP 0.25 compatibility
+◾Implemented container content cost and recovery (thanks to ozraven)
+◾Implemented science recovery (thanks to ozraven)
+◾Converted addModule.cfg to module manager patches (thanks to ozraven)
+◾Adjusted some parts costs
+◾Fixed minor UI glitch in container editor (thanks to ozraven)
+◾Fixed a bug with grapple when the join is broken
+◾Fixed winch ejection for KSP x64 version
+◾Fixed retracting cable after using the winch ejection
+◾Fixed winch head locking in some situation (high gravity planet)
+◾Fixed KASModuleGrab fixedupdate method in case of inheritance
+
+
+### 0.4.8 (1 September 2014)
+- 0.24.2 compatibility
+- Fixed explosions when grabbing a part with x64 version of KSP
+- Fixed kerbal teleportation to zero velocity when grabbing a part in space (ex : orbiting moon)
+- Fixed NRE when grabbing a stateful part from a container (Thanks to Angavrilov)
+- Some Spelling/grammar fixes for part descriptions (Thanks to Dennovin)
+
 ### 0.4.7 (1 April 2014)
 - Pipes can now be used as fuel lines.
 - Stack winches consistently let stack fuel flow through if and only if the head is fully pulled in and locked.
