@@ -1,4 +1,4 @@
-### 0.4.9 (1 September 2014)
+### 0.4.9 (8 October 2014)
 - KSP 0.25 compatibility
 - Implemented container content cost and recovery (thanks to ozraven)
 - Implemented science recovery (thanks to ozraven)
