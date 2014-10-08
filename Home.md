@@ -21,4 +21,4 @@ Welcome to the KAS wiki !
 
 ## See Also
 - [Bug Reporting Guidelines](wiki/Bug Reporting)
-- [Forum Thread](http://forum.kerbalspaceprogram.com/showthread.php/25563-0-20-KAS-v0-3-1-Kerbal-Attachment-System)
+- [Forum Thread](http://forum.kerbalspaceprogram.com/threads/92514-0-24-2-Kerbal-Attachment-System-%28KAS%29-0-4-8-Fixed-for-0-24-2-x86-x64-%29)
