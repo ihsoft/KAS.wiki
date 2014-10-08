@@ -1,8 +1,5 @@
 Welcome to the KAS wiki !
 
-## Getting Started
-- [Bug Reporting Guidelines](wiki/Bug Reporting)
-
 ## How to use
 
 #### In editor
@@ -23,4 +20,5 @@ Welcome to the KAS wiki !
 - [License](https://github.com/KospY/KAS/blob/master/LICENSE.md)
 
 ## See Also
+- [Bug Reporting Guidelines](wiki/Bug Reporting)
 - [Forum Thread](http://forum.kerbalspaceprogram.com/showthread.php/25563-0-20-KAS-v0-3-1-Kerbal-Attachment-System)
