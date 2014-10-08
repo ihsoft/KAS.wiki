@@ -13,10 +13,10 @@ Welcome to the KAS wiki !
 - [Grabbing and locking parts](wiki/Grabbing and locking)
 
 ## Modding
-- [Part modules - KASModuleGrab](wiki/KASModuleGrab)
-- [Part modules - KASModulePartBay](wiki/KASModulePartBay)
-- [Part modules - KASModuleContainer](wiki/KASModuleContainer)
-- [Part modules - KASModuleWinch](wiki/KASModuleWinch)
+- [KASModuleGrab](wiki/KASModuleGrab)
+- [KASModulePartBay](wiki/KASModulePartBay)
+- [KASModuleContainer](wiki/KASModuleContainer)
+- [KASModuleWinch](wiki/KASModuleWinch)
 
 ## Reference
 - [Version history](wiki/Changelog)
