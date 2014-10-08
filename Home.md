@@ -1,9 +1,6 @@
 Welcome to the KAS wiki !
 
 ## Getting Started
-- [Overview of KAS](wiki/Overview)
-- [Installation Instructions](wiki/Installation)
-- [Known issues](wiki/Known issues)
 - [Bug Reporting Guidelines](wiki/Bug Reporting)
 
 ## How to use
