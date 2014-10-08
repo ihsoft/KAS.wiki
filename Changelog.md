@@ -1,16 +1,15 @@
 ### 0.4.9 (1 September 2014)
-◾KSP 0.25 compatibility
-◾Implemented container content cost and recovery (thanks to ozraven)
-◾Implemented science recovery (thanks to ozraven)
-◾Converted addModule.cfg to module manager patches (thanks to ozraven)
-◾Adjusted some parts costs
-◾Fixed minor UI glitch in container editor (thanks to ozraven)
-◾Fixed a bug with grapple when the join is broken
-◾Fixed winch ejection for KSP x64 version
-◾Fixed retracting cable after using the winch ejection
-◾Fixed winch head locking in some situation (high gravity planet)
-◾Fixed KASModuleGrab fixedupdate method in case of inheritance
-
+- KSP 0.25 compatibility
+- Implemented container content cost and recovery (thanks to ozraven)
+- Implemented science recovery (thanks to ozraven)
+- Converted addModule.cfg to module manager patches (thanks to ozraven)
+- Adjusted some parts costs
+- Fixed minor UI glitch in container editor (thanks to ozraven)
+- Fixed a bug with grapple when the join is broken
+- Fixed winch ejection for KSP x64 version
+- Fixed retracting cable after using the winch ejection
+- Fixed winch head locking in some situation (high gravity planet)
+- Fixed KASModuleGrab fixedupdate method in case of inheritance
 
 ### 0.4.8 (1 September 2014)
 - 0.24.2 compatibility
