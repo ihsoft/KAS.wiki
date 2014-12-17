@@ -1,3 +1,8 @@
+### 0.4.9 (17 November 2014)
+- Updated for KSP 0.90
+- Added ModuleManager sanity checks (thx to Starstrider42)
+- Rewrite container cost and science computation (thx to angavrilov)
+
 ### 0.4.9 (8 October 2014)
 - KSP 0.25 compatibility
 - Implemented container content cost and recovery (thanks to ozraven)
