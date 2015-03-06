@@ -31,8 +31,7 @@ grabSndPath = KAS/Sounds/grab
 attachPartSndPath = KAS/Sounds/attach
 attachStaticSndPath = KAS/Sounds/grappleAttachStatic
 detachSndPath = KAS/Sounds/detach
-}
-```
+}```
 
 - `evaTransformName`: Name of the transform used for attaching the part to EVA. Can be "jetpackCollider" or "helmetCollider", 
 - `evaPartPos`: Position of the grabbed part relative to the transform.
