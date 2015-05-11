@@ -1,1 +1,0 @@
-For adding parts to a container, just right click on it from the editor to open the container GUI.
