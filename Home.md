@@ -8,9 +8,6 @@ Welcome to the KAS wiki !
 
 ## Modding
 The KAS plugin exposes part modules (classes extending the KSP  PartModule  class) which can be used by other mods.
-- [KASModuleGrab](wiki/KASModuleGrab)
-- [KASModulePartBay](wiki/KASModulePartBay)
-- [KASModuleContainer](wiki/KASModuleContainer)
 - [KASModuleWinch](wiki/KASModuleWinch)
 
 ## Reference
