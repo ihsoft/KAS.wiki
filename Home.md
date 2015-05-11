@@ -2,12 +2,6 @@ Welcome to the KAS wiki !
 
 ## How to use
 
-#### In editor
-
-- [Edit containers](wiki/Edit containers)
-
-#### In flight
-
 - [Default Keyboard Shortcuts](wiki/Default Keyboard Shortcuts)
 - [Resource transfer](wiki/Resource transfer)
 - [Grabbing and locking parts](wiki/Grabbing and locking)
