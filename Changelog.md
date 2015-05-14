@@ -7,7 +7,7 @@
 - Struts is now a lot stronger
 - Disable pause menu when canceling a strut/pipe link (using escape key)
 - Updated module 'KASModuleContainer' to move content to KIS storage system if detected
-- Module manager is now more needed
+- Module manager is no more needed
 - Removed modules depreciated by KIS : KASAddonPointer, KASAddonAddModule, KASModuleGrab, KASModulePartBay,  KASModuleTimedBomb.
 - Removed parts : Container Type A & B and bay, Stack connector port, Hook Support, Pipe end point and Horizontal & Vertical radial winch
 
