@@ -1,3 +1,7 @@
+### 0.5.1 (14 May 2015)
+- Added a warning if KIS is not detected
+- Fixed radial winch not allowing stack attach 
+
 ### 0.5.0 (14 May 2015)
 - Updated for KSP 1.0.2
 - Integrated KIS (KIS is now mandatory)
