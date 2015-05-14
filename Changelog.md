@@ -4,6 +4,7 @@
 - Updated port and winch to use KIS "mount" behaviour for attaching hooks on winches
 - Parts models update : Connector port, Stack and radial winch, magnet and grappling hook
 - New part : harpoon
+- Connector port can now be used for linking pipes
 - Struts is now a lot stronger
 - Disable pause menu when canceling a strut/pipe link (using escape key)
 - Updated module 'KASModuleContainer' to move content to KIS storage system if detected
