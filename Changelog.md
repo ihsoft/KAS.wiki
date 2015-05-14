@@ -1,6 +1,6 @@
 ### 0.5.0 (14 May 2015)
 - Updated for KSP 1.0.2
-- Integrated KIS (KIS is now needed)
+- Integrated KIS (KIS is now mandatory)
 - Updated port and winch to use KIS for hook mounting 
 - Parts models update : Connector port, Stack and radial winch, magnet and grappling hook
 - New part : harpoon
