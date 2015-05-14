@@ -1,3 +1,16 @@
+### 0.5.0 (14 May 2015)
+- Updated for KSP 1.0.2
+- Integrated KIS (KIS is now needed)
+- Updated port and winch to use KIS for hook mounting 
+- Parts models update : Connector port, Stack and radial winch, magnet and grappling hook
+- New part : harpoon
+- Struts is now a lot stronger
+- Disable pause menu when canceling a strut/pipe link (using escape key)
+- Updated module 'KASModuleContainer' to move content to KIS storage system if detected
+- Module manager is now more needed
+- Removed modules depreciated by KIS : KASAddonPointer, KASAddonAddModule, KASModuleGrab, KASModulePartBay,  KASModuleTimedBomb.
+- Removed parts : Container Type A & B and bay, Stack connector port, Hook Support, Pipe end point and Horizontal & Vertical radial winch
+
 ### 0.4.9 (17 November 2014)
 - Updated for KSP 0.90
 - Added ModuleManager sanity checks (thx to Starstrider42)
