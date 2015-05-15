@@ -11,6 +11,7 @@ The KAS plugin exposes part modules (classes extending the KSP  PartModule  clas
 - [KASModuleWinch](wiki/KASModuleWinch)
 - [KASModulePort](wiki/KASModulePort)
 - [KASModuleMagnet](wiki/KASModuleMagnet)
+- [KASModuleHarpoon](wiki/KASModuleHarpoon)
 - [KASModuleStrut](wiki/KASModuleStrut)
 
 ## Reference
