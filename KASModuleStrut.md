@@ -39,16 +39,16 @@ MODULE
 - `allowPumpFuel`: 
 - `tubeScale`: Scale of the tube generated between both parts
 - `jointScale`: Scale of the sphere generated to simulate the tube elbow at start/end point
-- `tubeSrcType`: Can be None, Rounded, ShiftedAndRounded or Joined. 
-1 None : Don't create a sphere to simulate tube ending
-Rounded : Create a sphere to simulate tube ending
-ShiftedAndRounded : Create a sphere to simulate tube ending and shift his position related to the size of the tube
-Joined : Create a sphere to simulate tube ending, shift his position related to the size of the tube and create a short tube to the current part
+- `tubeSrcType`: Can be None, Rounded, ShiftedAndRounded or Joined.  
+None : Don't create a sphere to simulate tube ending  
+Rounded : Create a sphere to simulate tube ending  
+ShiftedAndRounded : Create a sphere to simulate tube ending and shift his position related to the size of the tube   
+Joined : Create a sphere to simulate tube ending, shift his position related to the size of the tube and create a short tube to the current part   
 - `tubeTgtType`: Same as previous parameter but for the target part
-- `textureTiling`: 
-- `evaStrutPos`: 
-- `evaStrutRot`: 
-- `tubeTexPath`: 
-- `sndLinkPath`: 
-- `sndUnlinkPath`: 
-- `sndBrokePath`: 
+- `textureTiling`: Tilling of the texture used for the tube
+- `evaStrutPos`: Position of the tube ending on kerbal during link mode
+- `evaStrutRot`: Rotation of the tube ending on kerbal during link mode
+- `tubeTexPath`: Path of the texture used for the tube
+- `sndLinkPath`: Path of the sound used on link
+- `sndUnlinkPath`: Path of the sound used on unlink
+- `sndBrokePath`: Path of the sound used when the link is broken
