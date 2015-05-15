@@ -1,6 +1,6 @@
 #### `KASModuleHarpoon`
 
-This module will allow the part to act like a grapple.
+This module will allow the part to act like a grapple/harpoon.
 
 Sample module configuration with the default values :
 ```
