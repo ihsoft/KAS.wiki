@@ -13,7 +13,7 @@ MODULE
 	maxAngle = 0.10
 	breakForce = 15
 	allowDock = false
-        allowPumpFuel = false;
+	allowPumpFuel = false
 	hasCollider = false
 	tubeScale = 0.15
 	jointScale = 0.15
