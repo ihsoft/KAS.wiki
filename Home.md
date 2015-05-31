@@ -16,7 +16,7 @@ The KAS plugin exposes part modules (classes extending the KSP  PartModule  clas
 - [KASModuleStrut](wiki/KASModuleStrut)
 
 ## Reference
-- [Version history](wiki/Changelog)
+- [Version history](https://github.com/KospY/KAS/blob/master/changelog.md)
 - [License](https://github.com/KospY/KAS/blob/master/LICENSE.md)
 
 ## See Also
