@@ -21,4 +21,5 @@ The KAS plugin exposes part modules (classes extending the KSP  PartModule  clas
 
 ## See Also
 - [Bug Reporting Guidelines](https://github.com/KospY/KAS/blob/master/CONTRIBUTING.md)
-- [Forum Thread](http://forum.kerbalspaceprogram.com/threads/92514-0-24-2-Kerbal-Attachment-System-%28KAS%29-0-4-8-Fixed-for-0-24-2-x86-x64-%29)
+- [Forum Thread](https://forum.kerbalspaceprogram.com/index.php?/topic/142594-14-kerbal-attachment-system-kas-v064/)
+- [Forum Thread for upcoming replacement mod v1.0](https://forum.kerbalspaceprogram.com/index.php?/topic/150195-14-beta-kerbal-attachment-system-kas-v10-beta-10/&)
