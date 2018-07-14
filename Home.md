@@ -2,9 +2,9 @@ Welcome to the KAS wiki !
 
 ## How to use
 
-- [Default Keyboard Shortcuts](wiki/Default Keyboard Shortcuts)
-- [Resource transfer](wiki/Resource transfer)
-- [Grabbing and locking parts](wiki/Grabbing and locking)
+- [[Default Keyboard Shortcuts]]
+- [[Resource transfer]]
+- [[Grabbing and locking parts]]
 
 ## Modding
 The KAS plugin exposes part modules (classes extending the KSP  PartModule  class) which can be used by other mods.
