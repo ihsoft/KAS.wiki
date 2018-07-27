@@ -5,7 +5,7 @@ The KAS is being hugely refactored. The new `1.0` version will change the whole 
 # How to use
 
 * Towing with TB-60: [video](https://www.youtube.com/watch?v=DpCzKV_13jk).
-* Winches: [video](https://www.youtube.com/watch?v=DpCzKV_13jk).
+* Winches: [video](https://youtu.be/z01Vt18Krms).
 * Fueling station: [video](https://youtu.be/1LpVFIxZrDE).
 
 # For the mod developers
