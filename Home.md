@@ -11,6 +11,7 @@ The KAS is being hugely refactored. The new `1.0` version will change the whole 
 # For the mod developers
 
 * [KAS API v1 reference](https://ihsoft.github.io/KAS/APIv1).
+* TBD: How to control the `KAS` parts from the other mods.
 
 ## LEGACY - How to use
 
