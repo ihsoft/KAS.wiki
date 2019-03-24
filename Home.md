@@ -12,16 +12,3 @@ The KAS is being hugely refactored. The new `1.0` version will change the whole 
 
 * [KAS API v1 reference](https://ihsoft.github.io/KAS/APIv1).
 * TBD: How to control the `KAS` parts from the other mods.
-
-## LAGACY - Modding
-The KAS plugin exposes part modules (classes extending the KSP  PartModule  class) which can be used by other mods.
-- [KASModuleWinch](wiki/KASModuleWinch)
-- [KASModulePort](wiki/KASModulePort)
-- [KASModuleMagnet](wiki/KASModuleMagnet)
-- [KASModuleHarpoon](wiki/KASModuleHarpoon)
-- [KASModuleAnchor](wiki/KASModuleAnchor)
-- [KASModuleStrut](wiki/KASModuleStrut)
-
-## LRGACY - Reference
-- [Version history](https://github.com/ihsoft/KAS/blob/master/changelog.md)
-- [License](https://github.com/ihsoft/KAS/blob/master/LICENSE.md)
