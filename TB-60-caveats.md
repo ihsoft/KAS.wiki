@@ -1,6 +1,6 @@
 # Overview
 
-`TB-60` part was created to allow towing vessels. It's really good in this matter, but there are caveats. This part is an _active_ part, it actively tries to assist in the towed vessel steering. The drawback of that behavior is that this part must know the relative orientation between the tow track and the vessel being towed. You may think it's always obvious, but if you think about a vessel in 3D world, it'd be not so obvious. Long story short, TB-60 _has limitations_! If you try to use it, and don't satisfy the required prerequisites, then you'll get troubles. Up to the vessels destruction. Read thru this document to minimize the side effects.
+`TB-60` part was created to allow towing vessels. It's really good in this matter, but there are caveats. This part is an _active_ part, it actively tries to assist in the towed vessel steering. The drawback of that behavior is that this part must know the relative orientation between the tow track and the vessel being towed. You may think it's always obvious, but if you think about a vessel in 3D world, it'd be not so obvious. Long story short, TB-60 _has limitations_! If you try to use it, and don't satisfy the prerequisites, then you'll get troubles. Up to the vessels destruction. Read thru this document to minimize the side effects.
 
 # Part and the target port orientation
 
