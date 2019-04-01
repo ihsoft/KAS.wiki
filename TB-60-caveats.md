@@ -4,13 +4,19 @@
 
 # Part and the target port orientation
 
-It's vital to have both parts aligned with regard to the celestial body gravitation direction (I hope you don't use this part on orbit). The towbar expects that _up_ direction of both parts, the towbar and the target port, are actually rotate so that their "up" direction relate to the gravity force direction. If this condition is not met, expect weird behavior. At the very least, you should expect a momentum applied on the link on attach. If you're lucky, it won;t destroy your vessels.
+It's vital to have both parts aligned with regard to the celestial body gravitation direction (I hope you don't use this part on orbit). The towbar expects that _up_ direction of both parts, the towbar and the target port, is exactly matching the "up" direction, given the situation. When the vessels stay on surface, the "up" direction is opposite to the gravitational force direction. If this condition is not met, expect weird behavior. At the very least, you should expect a momentum applied on the link on attach. If you're lucky, it won't destroy your vessels. Heavy vessels tend to sustain this momentum better.
 
 The best way to achieve the right orientation is to attach TB-60 and the target port via the stack attach nodes. If you use `KIS`, then simply switch to stack attach mode. Most vessels are aligned along Z-axis, which is the stack one. So attaching TB-60 and its target along this axis is usually safe.
 
+You can visually verify if the port/TB60 parts are aligned right. Look at the part so that the camera orientation conforms the current "up" direction (i.e. "sky" should be at top, and "ground" at bottom). Notice a small yellow "lever" on the model, it must be located on the right side and pointing up. If that's the case, then the parts are properly aligned to the vessel and the celestial body. Of course, it assumes the vessel stays on surface as it expected to stay (not tilted or laying bottom top).
+
+# Parts positioning
+
+The relative positions are important too! The end points should be ideally located at the same height from the surface. Significant difference will apply significant momentum on connection. Moreover, a big difference can affect the locking and auto-steering features.
+
 # PhysX limitation
 
-Even if you did everything right, PhysX may have some surprises. Save game before attaching! Once attached and (hopefully) nobody get hurt, you can use the part safely. However, the very moment of attaching is always a risk. There are to many reasons of how the things may go wrong to try describing them here. Try, and if it didn't work, then re-try.
+Even if you did everything right, PhysX may have some surprises. Save game before attaching! Once attached and (hopefully) nobody get hurt, you can use the part safely. However, the very moment of attaching is always a risk. There are to many reasons of how the things may go wrong to try describing them here. Try, and if it didn't work, then reposition the parts and re-try.
 
 # Future plans
 
