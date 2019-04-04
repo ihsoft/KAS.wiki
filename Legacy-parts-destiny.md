@@ -54,7 +54,7 @@ Load a saved game of your choice, and you may get a dialog like this:
 
 ![A warning message](https://github.com/ihsoft/KAS/raw/next/WikiImages/Upgrade-v1.2-Confirmation.jpg)
 
-This is normal, not time to panic. The games warns you that the saved state has unknown parts. And you expect it, don't you? So, simply answer "OK".
+This is normal, not time to panic. The game warns you that the saved state has unknown parts. And you expect it, don't you? So, simply answer "OK".
 
 ## Get the game patched
 
