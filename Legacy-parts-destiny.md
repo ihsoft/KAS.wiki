@@ -86,7 +86,7 @@ Turns into this one with no issues:
 
 ![New KAS parts setup!](https://github.com/ihsoft/KAS/raw/next/WikiImages/Upgrade-v1.2-After.jpg)
 
-Note, that the upper image had the `cPort` parts docked. After the upgrade, the parts will stay docked, but there will be no pipe between them. The only way to resolve this awkward situation, is using `KIS` do decouple the parts. And using new parts to couple the vessels back.
+Note, that the upper image had the `cPort` parts docked. After the upgrade, the parts will stay docked, but there will be no pipe between them. The only way to resolve this awkward situation, is using `KIS` to decouple the parts. And using new parts to couple the vessels back.
 
 # Plans on supporting absent parts
 
