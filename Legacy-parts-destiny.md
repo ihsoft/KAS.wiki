@@ -52,9 +52,9 @@ __*If you have not received any errors when loading the game, do not think that 
 
 Load a saved game of your choice, and you may get a dialog like this:
 
-++++++TBD++++++
+![A warning message](https://github.com/ihsoft/KAS/raw/next/WikiImages/Upgrade-v1.2-Confirmation.jpg)
 
-This is normal, not time to panic. The games warns you that the saved state has unknown parts. And you expect it, don't you? So, simply answer "continue".
+This is normal, not time to panic. The games warns you that the saved state has unknown parts. And you expect it, don't you? So, simply answer "OK".
 
 ## Get the game patched
 
@@ -80,11 +80,11 @@ The only thing you can do is read this guide again. If this does not help, then 
 
 If you did everything right, then this setup:
 
-+++TBD+++
+![Legacy KAS parts setup](https://github.com/ihsoft/KAS/raw/next/WikiImages/Upgrade-v1.2-Before.jpg)
 
 Turns into this one with no issues:
 
-+++TBD+++
+![New KAS parts setup!](https://github.com/ihsoft/KAS/raw/next/WikiImages/Upgrade-v1.2-After.jpg)
 
 # Plans on supporting absent parts
 
