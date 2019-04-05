@@ -110,7 +110,7 @@ KISConfig
 
 Reload the game to have the changed values to take effect. Now, when you open kerbal's inventory, you'll find an extra button "Spawn item". It brings up an extra dialog that allows spawn a new part in the inventory for free. Also, if you right click on any part in the inventory, there will be extra menu option "Dispose". It destroys the item. Using this two powerful features you can re-configure any setup without spending your carrier game budget.
 
-![A warning message](https://github.com/ihsoft/KAS/raw/next/WikiImages/KIS-debug-features.jpg)
+![KIS debug features](https://github.com/ihsoft/KAS/raw/next/WikiImages/KIS-debug-features.jpg)
 
 # Plans on supporting absent parts
 
