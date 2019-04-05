@@ -14,3 +14,7 @@ Welcome to the KAS Wiki!
 # For old-school games
 
 * [Where are the legacy parts?!](Legacy-parts-destiny)
+
+# Houston, we have a problem
+
+If you've found a bug or have a question, go to the [official forum](https://forum.kerbalspaceprogram.com/index.php?/topic/142594-15-kerbal-attachment-system-kas-v11/). Be ready to proive screenshots, videos and the [log file](https://github.com/ihsoft/KIS/wiki/Troubleshooting#how-to-get-the-games-log-file).
