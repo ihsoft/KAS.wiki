@@ -38,7 +38,7 @@ Make distinguished saves for any moment of your play! _Quicksave_ is not the sav
 
 ## Upgrade to the new version
 
-Exit the game if it's running. Upload the new version and install it according to the [instructions](https://github.com/ihsoft/KAS#how-to-install). Or simply update via `CKAN`.
+Exit the game if it's running. Upload the new version of KAS and install it according to the [instructions](https://github.com/ihsoft/KAS#how-to-install). Or simply update via `CKAN`.
 
 ## First start
 
