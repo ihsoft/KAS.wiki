@@ -110,6 +110,8 @@ KISConfig
 
 Reload the game to have the changed values to take effect. Now, when you open kerbal's inventory, you'll find an extra button "Spawn item". It brings up an extra dialog that allows spawn a new part in the inventory for free. Also, if you right click on any part in the inventory, there will be extra menu option "Dispose". It destroys the item. Using this two powerful features you can re-configure any setup without spending your carrier game budget.
 
+![A warning message](https://github.com/ihsoft/KAS/raw/next/WikiImages/KIS-debug-features.jpg)
+
 # Plans on supporting absent parts
 
 Anchor and harpoon parts are not supported by the new KAS. This was done intentionally, because the old design did not fit the new paradigm. It is planned to redesign these parts and implement them in accordance with the new requirements. However, no specific milestones have been established. If you have ideas or want to speed up development, you can express it in the general forum or on Patreon.
