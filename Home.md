@@ -13,4 +13,4 @@ Welcome to the KAS Wiki!
 
 # For old-school games
 
-* [Where are the legacy parts?!](#Legacy-parts-destiny)
+* [Where are the legacy parts?!](Legacy-parts-destiny)
