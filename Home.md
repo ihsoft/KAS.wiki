@@ -10,3 +10,7 @@ Welcome to the KAS Wiki!
 
 * [KAS API v1 reference](https://ihsoft.github.io/KAS/APIv1).
 * TBD: How to control the `KAS` parts from the other mods.
+
+# For old-school games
+
+* [Where are the legacy parts?!](#Legacy-parts-destiny)
