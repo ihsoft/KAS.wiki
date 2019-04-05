@@ -18,7 +18,7 @@ New `KAS` has a special upgrade pipeline that ensures you can load a game with t
 
 The following parts will be replaced with a new `KAS` part. The replacement is not guaranteed to match by mass, cost, or use. It's only a kind of "refund" from "KAS Laboratories, Inc." for the lost equipment.
 
-* `CC-R2 Connector Port` => `JS-1 Joint Socket`. It backed by our own funds. The best offer on market! If the old port was docked to another vessel, than we keep the docking. However we won't provide any pipes anymore.
+* `CC-R2 Connector Port` => `JS-1 Joint Socket`. It's backed by our own funds. The best offer on market! If the old port was docked to another vessel, then we keep the docking. However we don't provide any pipes anymore.
 * `CS-R2 Portable Strut` => `CH-1 Cable Hook`. This hook alone cannot make a strut, you also need to buy `PCB-1` as counterpart (sold separately).
 * `Winch IW-50` => `HW-80 Winch`. Sponsored by [Kerbal Motion LLC](https://wiki.kerbalspaceprogram.com/wiki/Category:Kerbal_Motion_LLC), a limited time offer.
 * `Winch RW-50` => `W-50 Winch`. Brought to you by [Experimental Engineering Group](https://wiki.kerbalspaceprogram.com/wiki/Category:Experimental_Engineering_Group). No one knows why.
