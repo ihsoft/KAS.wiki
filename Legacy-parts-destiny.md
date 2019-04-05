@@ -101,10 +101,6 @@ KISConfig
 	{
 		itemDebug = true
 	}
-	Debug
-	{
-		partAlignToolKey = &K
-	}
 }
 ```
 
