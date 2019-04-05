@@ -88,6 +88,28 @@ Turns into this one with no issues:
 
 Note, that the upper image had the `cPort` parts docked. After the upgrade, the parts will stay docked, but there will be no pipe between them. The only way to resolve this awkward situation, is using `KIS` to decouple the parts. And using new parts to couple the vessels back.
 
+# Using KIS to cleanup the game
+
+`KIS v1.18` has debugging ability that allows spawning new parts in flight or disposing the unneeded ones. It's not what you would normally use in a career game, but you may use this feature to cleanup your saved game after the `KAS` migration. E.g. you may go thru the vessels that used to be connected via `CC-R2` and reconnect them using new pair of parts: `JS-1` + `TJ-1`. Or you can use the dispose feature to drop the old parts  before starting the upgrade.
+
+To enable debugging in `KIS`, find `settings.cfg` file in its folder and change the values:
+
+```
+KISConfig
+{
+	Global
+	{
+		itemDebug = true
+	}
+	Debug
+	{
+		partAlignToolKey = &K
+	}
+}
+```
+
+Reload the game to have the changed values to take effect. Now, when you open kerbal's inventory, you'll find an extra button "Spawn item". It brings up an extra dialog that allows spawn a new part in the inventory for free. Also, if you right click on any part in the inventory, there will be extra menu option "Dispose". It destroys the item. Using this two powerful features you can re-configure any setup without spending your carrier game budget.
+
 # Plans on supporting absent parts
 
 Anchor and harpoon parts are not supported by the new KAS. This was done intentionally, because the old design did not fit the new paradigm. It is planned to redesign these parts and implement them in accordance with the new requirements. However, no specific milestones have been established. If you have ideas or want to speed up development, you can express it in the general forum or on Patreon.
