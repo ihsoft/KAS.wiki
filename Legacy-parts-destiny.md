@@ -66,11 +66,7 @@ Regardless to how the process went (there may be some or many errors thrown), sa
 
 ## Load the patched game
 
-You may ask yourself "why should I load a game that is already fixed?". No need to ask questions! Just load the saved game. It is important that you do it.
-
-## Save the game again
-
-I'm serious. You might think that this is not necessary. Wrong! You may think that this is some kind of freaking voodoo, and you will be right. Just do it - SAVE THIS GAME! And this file will be what you can safely use.
+You may ask yourself "why should I load a game that is already fixed?". A short answer: if you don't, it won't work. The long answer is out of the scope of this document, so just load the saved game. It is important that you do it. _Now_ game is safe to play.
 
 # It didn't work! What do I do???
 
