@@ -106,7 +106,7 @@ Reload the game to have the changed values to take effect. Now, when you open ke
 
 # Plans on supporting absent parts
 
-Anchor and harpoon parts are not supported by the new KAS. This was done intentionally, because the old design did not fit the new paradigm. It is planned to redesign these parts and implement them in accordance with the new requirements. However, no specific milestones have been established. If you have ideas or want to speed up development, you can express it in the general forum or on [Patreon](https://www.patreon.com/ihsoft).
+Anchor and harpoon parts are not supported by the new KAS. This was done intentionally, because the old design did not fit the new paradigm. It is planned to redesign these parts and implement them in accordance with the new requirements. However, no specific milestones have been established. If you have ideas or want to speed up development, you can express it on the general forum or on [Patreon](https://www.patreon.com/ihsoft).
 
 # I want my legacy parts back!
 
