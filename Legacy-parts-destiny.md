@@ -113,7 +113,7 @@ Anchor and harpoon parts are not supported by the new KAS. This was done intenti
 If you want to get the legacy parts back, you still can do it. At your full responsibility! Before reading further, please, note the following:
 
 1. The legacy parts are completely _not_ maintained.
-2. There were reports that some of the legacy parts are already broken for `KSP v1.7`. Due to #1 nobody is going to fix anything.
+2. There were reports that some of the legacy parts are already broken in `KSP v1.7`. Due to #1 nobody is going to fix anything.
 3. Last time the legacy parts were compiled was year 2018. Sooner or later _all these parts_ will become completely non-functional. It's not about "if", it's about "when".
 
 So, to bring back the legacy parts:
