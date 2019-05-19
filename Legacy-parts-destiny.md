@@ -106,4 +106,20 @@ Reload the game to have the changed values to take effect. Now, when you open ke
 
 # Plans on supporting absent parts
 
-Anchor and harpoon parts are not supported by the new KAS. This was done intentionally, because the old design did not fit the new paradigm. It is planned to redesign these parts and implement them in accordance with the new requirements. However, no specific milestones have been established. If you have ideas or want to speed up development, you can express it in the general forum or on Patreon.
+Anchor and harpoon parts are not supported by the new KAS. This was done intentionally, because the old design did not fit the new paradigm. It is planned to redesign these parts and implement them in accordance with the new requirements. However, no specific milestones have been established. If you have ideas or want to speed up development, you can express it in the general forum or on [Patreon](https://www.patreon.com/ihsoft).
+
+# I want my legacy parts back!
+
+If you want to get the legacy parts back, you still can do it. At your full responsibility! Before reading further, please, note the following:
+
+1. The legacy parts are completely _not_ maintained.
+2. There were reports that some of the legacy parts are already broken for `KSP v1.7`. Due to #1 nobody is going to fix anything.
+3. Last time the legacy parts were compiled was year 2018. Sooner or later _all these parts_ will become completely non-functional. It's not about "if", it's about "when".
+
+So, to bring back the legacy parts:
+
+1. Download the latest release that had them. E.g. [KAS v1.1](https://kerbal.curseforge.com/projects/kerbal-attachment-system-kas/files/2633329).
+2. Find folder `GameData/KAS/LEGACY` in the release archive and extract it.
+3. Ensure that the extracted files are located in your game at exactly same location: `GameData/KAS/LEGACY`.
+4. Find the `KAS` compatibility patch and disable it. It's located at `GameData/KAS/Patches/COMP-LegacyParts.cfg`. Either drop this file or rename it to non-cfg extension.
+5. Keep in mind that every `KAS` update will rollback these changes.
