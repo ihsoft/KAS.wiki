@@ -1,3 +1,5 @@
+___NOTE__. The compatibility patch has been deprecated in `KAS v1.6`. In order to use the approach, described below, you need to downgrade to `KAS v1.5`._
+
 # Overview
 
 It's been announced multiple times during the path of half a year that the legacy parts (`KAS 0.6+`) will eventually be removed from the mod. Their support has been terminated in year 2018, and now it's time to keep the promise: drop them from the mod! Starting from `KAS v1.2` the legacy parts will no longer be shipped in the release archive. If you have a game that uses them, and you want keep playing it, you _must_ carefully read thru this Wiki! Remember, that absolutely no support is offered on the legacy parts.
