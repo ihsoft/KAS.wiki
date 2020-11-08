@@ -2,6 +2,7 @@ Welcome to the KAS Wiki!
 
 # How to use
 
+* __RECOMMENDED!__ [Overview of the parts and the use cases](How-to-use-KAS).
 * Towing with TB-60: [video](https://www.youtube.com/watch?v=DpCzKV_13jk).
 * Winches: [video](https://youtu.be/z01Vt18Krms).
 * Fueling station: [video](https://youtu.be/1LpVFIxZrDE).
